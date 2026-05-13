@@ -1,0 +1,785 @@
+<!DOCTYPE html>
+<html dir="" lang="en-US">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0, maximum-scale=1, minimum-scale=1, target-densitydpi=device-dpi" name="viewport">
+  <title>nandu – Personal Portfolio Theme</title>
+  <meta content="max-image-preview:large" name="robots"/>
+  <style>img:is([sizes="auto" i], [sizes^="auto," i]) { contain-intrinsic-size: 3000px 1500px }</style>
+  <link href="bootstrap.min.css" id="bootstrap-css-css" media="all" rel="stylesheet" type="text/css"/>
+  <link href="scroll_button.css" id="scroll_button-css-css" media="all" rel="stylesheet" type="text/css"/>
+  <link href="plugin.css" id="nandu-plugins-css" media="all" rel="stylesheet" type="text/css"/>
+  <link href="spacing.css" id="spacing-css-css" media="all" rel="stylesheet" type="text/css"/>
+  <link href="unit.css" id="nandu-unit-css" media="all" rel="stylesheet" type="text/css"/>
+  <link href="core.css" id="nandu-core-css" media="all" rel="stylesheet" type="text/css"/>
+  <link href="responsive.css" id="nandu-responsive-css" media="all" rel="stylesheet" type="text/css"/>
+  <link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+  <script id="jquery-core-js" src="jquery.min.js" type="text/javascript"></script>
+  <script id="jquery-migrate-js" src="jquery-migrate.min.js" type="text/javascript"></script>
+</head>
+<body class="home wp-singular page-template-default page page-id-346 wp-embed-responsive wp-theme-nandu custom-el">
+<div class="nandu-body">
+  <div class="preloader">
+    <svg preserveAspectRatio="none" viewBox="0 0 1000 1000">
+      <path d="M0,1005S175,995,500,995s500,5,500,5V0H0Z" id="svg"></path>
+    </svg>
+    <h5 class="preloader-text">Loading</h5>
+  </div>
+
+  <nav class="navbar navbar-expand-lg main_menu">
+    <div class="container main_menu_bg">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#" aria-label="Nandu Home">
+        <!-- Inline SVG LOGO (replace if you have your own image) -->
+        <svg width="36" height="36" viewBox="0 0 64 64" aria-hidden="true">
+          <defs>
+            <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+              <stop offset="0" stop-color="#55E6A5"/>
+              <stop offset="1" stop-color="#2CC6FF"/>
+            </linearGradient>
+          </defs>
+          <circle cx="32" cy="32" r="30" fill="url(#g)"></circle>
+          <text x="32" y="38" text-anchor="middle" font-size="24" font-family="Arial, Helvetica, sans-serif" fill="#111827" font-weight="700">n</text>
+        </svg>
+        <span class="fw-bold" style="letter-spacing:.5px;">nandu</span>
+      </a>
+
+      <button aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler" data-bs-target="#navbarNav" data-bs-toggle="collapse" type="button">
+        <i class="fa-sharp fa-regular fa-bars bar_icon"></i>
+        <i class="fa-regular fa-xmark close_icon"></i>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav m-auto" id="menu-menu-1">
+          <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home current-menu-item page_item page-item-346 current_page_item current-menu-ancestor current-menu-parent current_page_parent current_page_ancestor menu-item-has-children dropdown has-dropdown active nav-item menu-item-396 nav-item" id="menu-item-396" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement">
+            <a class="nav-link text_hover_animaiton" href="#" title="Home">Home</a>
+            <!-- <ul class="droap_menu" role="menu">
+              <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home current-menu-item page_item page-item-346 current_page_item active nav-item menu-item-399 nav-item" id="menu-item-399" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-items" href="#" title="Multipage">Multipage</a></li>
+              <li class="menu-item menu-item-type-post_type menu-item-object-page nav-item menu-item-436 nav-item" id="menu-item-436" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-items" href="#" title="Onepage">Onepage</a></li>
+              <li class="menu-item menu-item-type-post_type menu-item-object-page nav-item menu-item-516 nav-item" id="menu-item-516" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-items" href="#" title="Parallax Background">Parallax Background</a></li>
+              <li class="menu-item menu-item-type-post_type menu-item-object-page nav-item menu-item-515 nav-item" id="menu-item-515" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-items" href="#" title="Video Background">Video Background</a></li>
+              <li class="menu-item menu-item-type-post_type menu-item-object-page nav-item menu-item-543 nav-item" id="menu-item-543" itemscope="itemscope" itemtype="https://www.schema.org/SiteNavigationElement"><a class="dropdown-items" href="#" title="RTL">RTL</a></li>
+            </ul> -->
+          </li>
+          <li class="menu-item menu-item-type-custom menu-item-object-custom nav-item menu-item-573 nav-item"><a class="nav-link text_hover_animaiton" href="#about" title="about">about</a></li>
+          <li class="menu-item menu-item-type-custom menu-item-object-custom nav-item menu-item-574 nav-item"><a class="nav-link text_hover_animaiton" href="#service" title="services">services</a></li>
+          <li class="menu-item menu-item-type-custom menu-item-object-custom nav-item menu-item-575 nav-item"><a class="nav-link text_hover_animaiton" href="#projects" title="projects">projects</a></li>
+          <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children dropdown has-dropdown nav-item menu-item-189 nav-item"><a class="nav-link text_hover_animaiton" href="#blog" title="Blog">Blog</a>
+            <!-- <ul class="droap_menu" role="menu">
+              <li class="menu-item menu-item-type-post_type menu-item-object-page nav-item menu-item-598 nav-item"><a class="dropdown-items" href="#" title="Blog List">Blog List</a></li>
+              <li class="menu-item menu-item-type-post_type menu-item-object-post nav-item menu-item-576 nav-item"><a class="dropdown-items" href="#" title="Blog Details">Blog Details</a></li>
+            </ul> -->
+          </li>
+          <li class="menu-item menu-item-type-post_type menu-item-object-page nav-item menu-item-398 nav-item"><a class="nav-link text_hover_animaiton" href="#footer" title="Contact">Contact</a></li>
+        </ul>
+        <span aria-controls="offcanvasRight" class="toggle_icon c-pointer" data-bs-target="#offcanvasRight" data-bs-toggle="offcanvas">
+          <i class="fa-sharp fa-sharp fa-regular fa-bars bar_icon-staggered"></i>
+        </span>
+      </div>
+    </div>
+  </nav>
+
+  <div class="offcanvas offcanvas-end" id="offcanvasRight" tabindex="-1">
+    <div class="offcanvas-header">
+      <a class="offcanvas-logo d-flex align-items-center gap-2" href="#" aria-label="Nandu Home">
+        <!-- Reuse the same inline SVG logo -->
+        <svg width="28" height="28" viewBox="0 0 64 64" aria-hidden="true">
+          <defs>
+            <linearGradient id="g2" x1="0" x2="1" y1="0" y2="1">
+              <stop offset="0" stop-color="#55E6A5"/>
+              <stop offset="1" stop-color="#2CC6FF"/>
+            </linearGradient>
+          </defs>
+          <circle cx="32" cy="32" r="30" fill="url(#g2)"></circle>
+          <text x="32" y="38" text-anchor="middle" font-size="24" font-family="Arial, Helvetica, sans-serif" fill="#111827" font-weight="700">n</text>
+        </svg>
+        <span class="fw-semibold">nandu</span>
+      </a>
+      <button aria-label="Close" class="btn-close" data-bs-dismiss="offcanvas" type="button">
+        <i class="fa-regular fa-xmark"></i>
+      </button>
+    </div>
+    <div class="offcanvas-body">
+      <div class="tf__design_form offcanvas_form">
+        <div class="offcanvas-content-box">
+          <h4 class="offcanvas_title">About us</h4>
+          <p>
+            Lorem ipsum dolor sit amet, consectetur elit, sed do eiusmod tempor incididunt ut labore et magna aliqua. Ut enim ad minim veniam laboris.
+          </p>
+        </div>
+        <div class="offcanvas_contact_form">
+          <h4 class="offcanvas_title">Get In Touch</h4>
+          <div class="wpcf7 no-js" dir="ltr" id="wpcf7-f109-o1" lang="en-US">
+            <div class="screen-reader-response"><p aria-atomic="true" aria-live="polite" role="status"></p><ul></ul></div>
+            <form action="/wp/nandu/#wpcf7-f109-o1" aria-label="Contact form" class="wpcf7-form init" data-status="init" method="post" novalidate="novalidate">
+              <div style="display: none;">
+                <input name="_wpcf7" type="hidden" value="109"/>
+                <input name="_wpcf7_version" type="hidden" value="5.8.2"/>
+                <input name="_wpcf7_locale" type="hidden" value="en_US"/>
+                <input name="_wpcf7_unit_tag" type="hidden" value="wpcf7-f109-o1"/>
+                <input name="_wpcf7_container_post" type="hidden" value="0"/>
+                <input name="_wpcf7_posted_data_hash" type="hidden" value=""/>
+              </div>
+              <span class="wpcf7-form-control-wrap" data-name="your-name"><input aria-invalid="false" aria-required="true" autocomplete="name" class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required" name="your-name" placeholder="Your Name" size="40" type="text" value=""/></span>
+              <span class="wpcf7-form-control-wrap" data-name="your-email"><input aria-invalid="false" aria-required="true" autocomplete="email" class="wpcf7-form-control wpcf7-email wpcf7-validates-as-required wpcf7-text wpcf7-validates-as-email" name="your-email" placeholder="Your Email" size="40" type="email" value=""/></span>
+              <span class="wpcf7-form-control-wrap" data-name="your-subject"><textarea aria-invalid="false" class="wpcf7-form-control wpcf7-textarea" cols="10" name="your-subject" placeholder="Message" rows="5"></textarea></span>
+              <input class="wpcf7-form-control wpcf7-submit has-spinner common_btn" type="submit" value="submit now"/><div aria-hidden="true" class="wpcf7-response-output"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="custom-el" data-elementor-id="346" data-elementor-type="wp-page">
+    <div class="e-con-full e-flex e-con e-parent custom-container" data-core-v316-plus="true" data-element_type="container" data-id="85e8e20" data-settings='{"content_width":"full"}' id="section-85e8e20'">
+      <div class="custom-widget" data-element_type="widget" data-id="f3a9dc8" data-widget_type="hero_header.default" id="widget-f3a9dc8">
+        <div class="custom-widget">
+          <section class="tf__banner banner" style="background: none;">
+            <div class="container">
+              <div class="row justify-content-between">
+                <div class="col-xl-6 col-lg-8">
+                  <div class="tf__banner_text">
+                    <h1>
+                      HI, I'M nandu! Creative
+                      <span class="cd-headline rotate-1">
+                        <span class="cd-words-wrapper">
+                          <b class="is-visible">Designer</b>
+                          <b class="">Coder</b>
+                          <b class="">Builder</b>
+                        </span>
+                      </span>
+                    </h1>
+                    <p>
+As a Full Stack Developer, I design and build end-to-end web applications, combining creative front-end design with efficient back-end development. I focus on creating seamless, scalable, and user-friendly digital experiences.
+                    </p>
+                    <ul>
+                      <li>
+                        <a class="common_btn" href="#">
+                          Download CV <i aria-hidden="true" class="fa-solid fa-arrow-down-to-line"></i>
+                        </a>
+                      </li>
+                      <!-- <li>
+                        <a class="banner_video_btn play_btn" href="https://www.youtube.com/watch?v=B-ytMSuwbf8">
+                          <i aria-hidden="true" class="fas fa-play-circle"></i> Watch The Video
+                        </a>
+                      </li> -->
+                    </ul>
+                  </div>
+                </div>
+                <div class="col-xl-5 col-lg-4">
+                  <div class="tf__banner_img">
+                    <div class="img">
+                      <!-- HERO / PROFILE PHOTO -->
+                      <img src="nandu.jpeg" width="560" height="620" class="img-fluid rounded-4 shadow-lg" alt="Portrait of Nandu – UI/UX Designer" loading="lazy"/>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <div class="custom-widget" data-element_type="widget" data-id="965cdd7" data-widget_type="service_section.default" id="widget-965cdd7">
+        <div class="custom-widget">
+          <section class="tf__service pt_130 xs_pt_80" id="service">
+            <div class="container">
+              <div class="row">
+                <div class="col-lg-12 m-auto mb_40">
+                  <div class="tf__section_heading">
+                    <h5 class="has-animation">MY SERIVCE</h5>
+                    <h2 class="has-animation">
+                     Developing dynamic websites and applications
+<br/> with complete front-end & back-end solutions
+                    </h2>
+                  </div>
+                </div>
+              </div>
+              <div class="row">
+                <!-- Services unchanged (SVG icons already present) -->
+                <div class="col-lg-4 col-md-6">
+                  <div class="tf__single_service fade_left" data-trigerid="service">
+                    <span><svg xmlns="http://www.w3.org/2000/svg" width="99" height="101" viewBox="0 0 99 101" fill="none"><path d="M76.0618 100.003H1.44788C0.675676 100.003 0 99.3278 0 98.5556V23.7487C0 22.9765 0.675676 22.3008 1.44788 22.3008H76.0618C76.834 22.3008 77.5097 22.9765 77.5097 23.7487V98.4591C77.5097 99.3278 76.834 100.003 76.0618 100.003ZM2.89575 97.1077H74.6139V25.1965H2.89575V97.1077Z" fill="#55E6A5"></path><path d="M97.0071 77.6062H22.3932C21.621 77.6062 20.9453 76.9305 20.9453 76.1583V50.4826C20.9453 49.7104 21.621 49.0347 22.3932 49.0347H41.4086C42.1808 49.0347 42.8565 49.7104 42.8565 50.4826C42.8565 51.2548 42.1808 51.9305 41.4086 51.9305H23.8411V74.7104H95.5592V2.89575H23.8411V23.7452C23.8411 24.5174 23.1654 25.1931 22.3932 25.1931C21.621 25.1931 20.9453 24.5174 20.9453 23.7452V1.44788C20.9453 0.675676 21.621 0 22.3932 0H97.0071C97.7793 0 98.455 0.675676 98.455 1.44788V76.1583C98.455 77.027 97.7793 77.6062 97.0071 77.6062Z" fill="#55E6A5"></path><path d="M50.3866 54.8279C47.9735 54.8279 46.043 52.8974 46.043 50.4843C46.043 48.0711 47.9735 46.1406 50.3866 46.1406C52.7997 46.1406 54.7302 48.0711 54.7302 50.4843C54.7302 52.8974 52.7997 54.8279 50.3866 54.8279ZM50.3866 49.0364C49.6144 49.0364 48.9387 49.7121 48.9387 50.4843C48.9387 51.2565 49.6144 51.9321 50.3866 51.9321C51.1588 51.9321 51.8345 51.2565 51.8345 50.4843C51.8345 49.7121 51.1588 49.0364 50.3866 49.0364Z" fill="#55E6A5"></path></svg></span>
+                    <h3>Website Design</h3>
+                    <p>Building modern, responsive, and user-friendly websites with seamless functionality. From front-end design to back-end integration, I create solutions that deliver performance and reliability.</p>
+                  </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                  <div class="tf__single_service fade_left" data-trigerid="service">
+                    <span><svg xmlns="http://www.w3.org/2000/svg" width="127" height="100" viewBox="0 0 127 100" fill="none"><path d="M63.7291 99.9969C63.2929 99.9969 62.8568 99.7789 62.5296 99.4517L0.484306 33.699C-0.0609081 33.1537 -0.0609081 32.3904 0.26622 31.7362L16.2955 3.82122C16.6226 3.27601 17.1679 2.94888 17.7131 2.94888H26.2184C27.0907 2.94888 27.854 3.71218 27.854 4.58452C27.854 5.45686 27.0907 6.22016 26.2184 6.22016H18.6945L3.75559 32.2814L63.7291 95.9624L123.266 32.2814L106.583 6.11113H42.6839C41.8115 6.11113 41.0482 5.34783 41.0482 4.47549C41.0482 3.60314 41.8115 2.83984 42.6839 2.83984H107.346C107.891 2.83984 108.437 3.16697 108.764 3.60314L126.647 31.5181C127.083 32.1724 126.974 32.9356 126.429 33.4809L64.9286 99.3427C64.6015 99.8879 64.1653 99.9969 63.7291 99.9969Z" fill="#55E6A5"></path><path d="M1.68373 34.2451C0.920431 34.2451 0.266175 33.6999 0.0480891 32.9366C-0.169996 32.0642 0.375217 31.1919 1.24756 30.9738L75.5057 14.2903C76.378 14.0722 77.2504 14.6174 77.4685 15.4897C77.6865 16.3621 77.1413 17.2344 76.269 17.4525L2.01086 34.1361C1.90182 34.1361 1.79277 34.2451 1.68373 34.2451Z" fill="#55E6A5"></path><path d="M125.227 34.2405C125.009 34.2405 124.9 34.2405 124.682 34.1314L42.1369 6.21648C41.2645 5.88936 40.8284 5.01702 41.1555 4.14468C41.4826 3.27234 42.355 2.83617 43.2273 3.1633L125.773 31.0782C126.645 31.4054 127.081 32.2777 126.754 33.1501C126.645 33.8043 125.991 34.2405 125.227 34.2405Z" fill="#55E6A5"></path><path d="M34.3962 9.1596C31.8882 9.1596 29.8164 7.08778 29.8164 4.57979C29.8164 2.07181 31.8882 0 34.3962 0C36.9042 0 38.976 2.07181 38.976 4.57979C38.976 7.08778 36.9042 9.1596 34.3962 9.1596ZM34.3962 3.27128C33.6329 3.27128 33.0877 3.81649 33.0877 4.57979C33.0877 5.34309 33.6329 5.88832 34.3962 5.88832C35.1595 5.88832 35.7047 5.34309 35.7047 4.57979C35.7047 3.92554 35.1595 3.27128 34.3962 3.27128Z" fill="#55E6A5"></path></svg></span>
+                    <h3>Backend Development</h3>
+                    <p>Designing secure, scalable, and efficient server-side applications. I focus on building APIs, managing databases, and ensuring smooth communication between the front-end and back-end systems.</p>
+                  </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                  <div class="tf__single_service fade_left" data-trigerid="service">
+                    <span><svg xmlns="http://www.w3.org/2000/svg" width="117" height="100" viewBox="0 0 117 100" fill="none"><path d="M74.2104 51.7634C73.8691 51.7634 73.414 51.6496 73.0727 51.4221C72.3902 50.8533 72.2764 49.7156 72.8452 49.033L110.502 3.52674H5.38219L43.0386 49.033C43.6074 49.7156 43.4937 50.8533 42.8111 51.4221C42.1285 51.9909 40.9908 51.8771 40.422 51.1945L0.490267 2.84414C0.0352047 2.38908 0.0352049 1.59271 0.262736 1.02388C0.490268 0.455056 1.17286 0 1.85546 0H114.37C115.052 0 115.621 0.34129 115.962 1.02388C116.19 1.59271 116.19 2.27531 115.735 2.84414L75.6894 51.0808C75.2343 51.5358 74.7792 51.7634 74.2104 51.7634Z" fill="#55E6A5"></path><path d="M58.0566 71.3299C57.6016 71.3299 57.0327 71.1024 56.6914 70.7611L44.5185 56.0853C43.9497 55.4027 44.0634 54.2651 44.746 53.6962C45.4286 53.1274 46.5663 53.2412 47.1351 53.9238L57.9428 67.0068L68.5231 54.2651C69.0919 53.5825 70.2295 53.4687 70.9121 54.0375C71.5947 54.6064 71.7085 55.744 71.1397 56.4266L59.308 70.7611C58.9667 71.1024 58.5117 71.3299 58.0566 71.3299Z" fill="#55E6A5"></path><path d="M114.256 99.9957H1.74217C1.05958 99.9957 0.490752 99.6544 0.149455 98.9719C-0.0780763 98.403 -0.0780765 97.7204 0.376986 97.1516L56.691 29.3473C57.3736 28.5509 58.625 28.5509 59.3076 29.3473L115.508 97.2654C115.963 97.7204 115.963 98.5168 115.735 99.0856C115.508 99.6544 114.939 99.9957 114.256 99.9957ZM5.38267 96.5827H110.616L58.0562 33.1015L5.38267 96.5827Z" fill="#55E6A5"></path><path d="M58.0561 26.7355C57.146 26.7355 56.3496 25.9392 56.3496 25.0291V19.9096C56.3496 18.9995 57.146 18.2031 58.0561 18.2031C58.9662 18.2031 59.7626 18.9995 59.7626 19.9096V25.0291C59.7626 25.9392 58.9662 26.7355 58.0561 26.7355Z" fill="#55E6A5"></path><path d="M58.054 84.4156C55.3237 84.4156 53.1621 82.2541 53.1621 79.6375C53.1621 77.0209 55.3237 74.8594 58.054 74.8594C60.7844 74.8594 62.946 77.0209 62.946 79.6375C62.946 82.3679 60.7844 84.4156 58.054 84.4156ZM58.054 78.3861C57.2577 78.3861 56.5751 78.9549 56.5751 79.7513C56.5751 80.5476 57.2577 81.1165 58.054 81.1165C58.8504 81.1165 59.533 80.5476 59.533 79.7513C59.533 78.9549 58.8504 78.3861 58.054 78.3861Z" fill="#55E6A5"></path></svg></span>
+                    <h3>Database Management</h3>
+                    <p>Managing structured and unstructured data with SQL databases. I ensure data integrity, fast performance, and security, while enabling seamless storage and retrieval for web applications.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <div class="custom-widget" data-element_type="widget" data-id="e821686" data-widget_type="about-section.default" id="widget-e821686">
+        <div class="custom-widget">
+          <section class="tf__about pt_140 xs_pt_80" id="about">
+            <div class="container">
+              <div class="row justify-content-between">
+                <div class="col-xxl-7 col-lg-6 col-xl-6">
+                  <div class="pb_80 xs_pb_50">
+                    <div class="tf__section_heading">
+                      <h5 class="has-animation">ABOUT ME</h5>
+                      <h2 class="has-animation">Crafting Ideas Into Reality</h2>
+                    </div>
+                  </div>
+                  <div class="tf__about_text">
+                    <p>
+            A passionate Full Stack Developer who blends design and development to craft user-friendly, scalable, and impactful web applications. With a balance of creativity and logic, I transform ideas into reality, ensuring every project delivers both functionality and visual appeal.
+                    </p>
+                    <a class="common_btn" href="#">
+                      Download Cv <i aria-hidden="true" class="fa-solid fa-arrow-down-to-line"></i>
+                    </a>
+                  </div>
+                </div>
+                <div class="col-xxl-4 col-lg-6 col-xl-6">
+                  <!-- <div class="tf__about_img fade_right" data-trigerid="about"> -->
+                    <!-- ABOUT IMAGE -->
+                    <img src="nandu.jpeg" width="540" height="620" class="img-fluid rounded-4 shadow" alt="Nandu working at a desk with design sketches" loading="lazy"/>
+                    <!-- <div class="tf__about_img_text">
+                      <i aria-hidden="true" class="fas fa-chart-pie"></i>
+                      <div class="tf__about_content">
+                        <h4>Daily Activity</h4>
+                        <p>Loream is ispam</p>
+                      </div>
+                    </div> -->
+                  <!-- </div> -->
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <div class="custom-widget" data-element_type="widget" data-id="c2b46e8" data-widget_type="design-section.default" id="widget-c2b46e8">
+        <div class="custom-widget">
+          <section class="tf__design mt_135 xs_mt_40 mb_120 xs_mb_80" id="counter">
+            <div class="container">
+              <div class="row">
+                <div class="col-xl-6 col-lg-6">
+                  <div class="tf__design_text">
+                    <h2>Design <span>and Development</span></h2>
+                    <p class="">
+As a Full Stack Developer, I specialize in creating end-to-end web solutions that combine modern design with robust development. My expertise spans responsive front-end interfaces, scalable back-end systems, and efficient database management. I focus on building applications that are not only visually appealing but also secure, reliable, and performance-driven, ensuring real value for users and businesses.
+                    </p>
+                  </div>
+                  <div class="row">
+                                                                           <div class="col-xl-6 col-md-6">
+                                             <div class="tf__design_counter fade_left" data-trigerid="counter" style="translate: none; rotate: none; scale: none; transform: translate(0px, 0px); opacity: 1;">
+                                                  <span class="icon">
+                                                       <svg xmlns="http://www.w3.org/2000/svg" width="75" height="60" viewBox="0 0 75 60" fill="none"><g clip-path="url(#clip0_2773_413)"><path d="M29.6018 60.0002C29.3531 60.0002 29.1043 59.8743 28.9178 59.7484L0.248601 30.6613C-0.124534 30.2835 -0.124534 29.7169 0.248601 29.3392L28.9799 0.252066C29.3531 -0.125689 29.9128 -0.125689 30.2859 0.252066L58.9551 29.2762C59.3282 29.654 59.3282 30.2206 58.9551 30.5983L30.2859 59.6854C30.0993 59.8743 29.8506 60.0002 29.6018 60.0002ZM2.23865 29.9687L29.6018 57.6707L56.965 29.9687L29.6018 2.26676L2.23865 29.9687Z" fill="#55E6A5"></path><path d="M51.8646 53.4512C51.6159 53.4512 51.3671 53.3252 51.1806 53.1993L43.7179 45.6442C43.3447 45.2665 43.3447 44.6998 43.7179 44.3221C44.091 43.9443 44.6507 43.9443 45.0238 44.3221L51.8025 51.1846L72.7602 29.9674L51.8646 8.81317L30.285 30.66C29.9119 31.0377 29.3522 31.0377 28.9791 30.66C28.6059 30.2822 28.6059 29.7156 28.9791 29.3378L51.1806 6.86144C51.5537 6.48369 52.1134 6.48369 52.4865 6.86144L74.688 29.3378C75.0612 29.7156 75.0612 30.2822 74.688 30.66L52.4865 53.1364C52.3 53.3252 52.1134 53.4512 51.8646 53.4512Z" fill="#55E6A5"></path><path d="M26.1812 35.9499C24.8753 35.9499 23.7559 34.8796 23.7559 33.4945C23.7559 32.1723 24.8131 31.0391 26.1812 31.0391C27.4872 31.0391 28.6066 32.1094 28.6066 33.4945C28.6066 34.8166 27.4872 35.9499 26.1812 35.9499ZM26.1812 32.9278C25.8703 32.9278 25.6215 33.1797 25.6215 33.4945C25.6215 33.8093 25.8703 34.0611 26.1812 34.0611C26.4922 34.0611 26.7409 33.8093 26.7409 33.4945C26.7409 33.1797 26.4922 32.9278 26.1812 32.9278Z" fill="#55E6A5"></path></g><defs><clipPath id="clip0_2773_413"><rect width="75" height="60" fill="white"></rect></clipPath></defs></svg>                                                  </span>
+                                                  <h3><span class="counter">2</span>+</h3>
+                                                  <p>Complete project</p>
+                                             </div>
+                                        </div>
+                                                                           <div class="col-xl-6 col-md-6">
+                                             <div class="tf__design_counter fade_left" data-trigerid="counter" style="translate: none; rotate: none; scale: none; transform: translate(0px, 0px); opacity: 1;">
+                                                  <span class="icon">
+                                                       <svg xmlns="http://www.w3.org/2000/svg" width="75" height="60" viewBox="0 0 75 60" fill="none"><g clip-path="url(#clip0_2773_398)"><path d="M70.8102 60.0031H4.19006C3.6314 60.0031 3.14258 59.3089 3.14258 58.5155C3.14258 57.7221 3.6314 57.0279 4.19006 57.0279H69.8325L72.6956 4.46591L51.6761 21.8213C51.1873 22.218 50.5588 22.0196 50.2794 21.3254C50.0001 20.6312 50.1398 19.7386 50.6286 19.3419L73.394 0.59814C73.7431 0.30062 74.1621 0.30062 74.5113 0.59814C74.8605 0.895661 75.0001 1.39153 75.0001 1.98657L71.8577 58.7138C71.7878 59.4081 71.3688 60.0031 70.8102 60.0031Z" fill="#55E6A5"></path><path d="M70.8101 60.0085H4.18994C3.63128 60.0085 3.21229 59.4135 3.14246 58.6201L0 1.89282C0 1.29778 0.139665 0.801911 0.488827 0.50439C0.837989 0.20687 1.25698 0.20687 1.60615 0.50439L45.1117 36.306C45.6006 36.7027 45.8101 37.5953 45.4609 38.2895C45.1816 38.9837 44.5531 39.2812 44.0642 38.7854L2.23464 4.47133L5.09777 57.0333H70.7402C71.2989 57.0333 71.7877 57.7275 71.7877 58.5209C71.8575 59.3143 71.3687 60.0085 70.8101 60.0085Z" fill="#55E6A5"></path><path d="M50.9078 22.0192C50.6285 22.0192 50.3492 21.9201 50.1397 21.6225L37.5 3.57296L24.7905 21.6225C24.3715 22.2176 23.743 22.2176 23.324 21.6225C22.905 21.0275 22.905 20.1349 23.324 19.5399L36.7318 0.399406C37.1508 -0.195635 37.7793 -0.195635 38.1983 0.399406L51.6061 19.4407C52.0251 20.0358 52.0251 20.9283 51.6061 21.5234C51.3966 21.8209 51.1871 22.0192 50.9078 22.0192Z" fill="#55E6A5"></path><path d="M51.1865 48.7997C49.0915 48.7997 47.3457 46.3204 47.3457 43.3452C47.3457 40.37 49.0915 37.8906 51.1865 37.8906C53.2815 37.8906 55.0273 40.37 55.0273 43.3452C55.0273 46.3204 53.2815 48.7997 51.1865 48.7997ZM51.1865 40.8658C50.2088 40.8658 49.4407 41.9567 49.4407 43.3452C49.4407 44.7336 50.2088 45.8245 51.1865 45.8245C52.1641 45.8245 52.9323 44.7336 52.9323 43.3452C52.9323 41.9567 52.1641 40.8658 51.1865 40.8658Z" fill="#55E6A5"></path></g><defs><clipPath id="clip0_2773_398"><rect width="75" height="60" fill="white"></rect></clipPath></defs></svg>                                                  </span>
+                                                  <h3><span class="counter">100</span>%</h3>
+                                                  <p>Positive Client Feedback</p>
+                                             </div>
+                                        </div>
+                                                                 </div>
+                </div>
+                <div class="col-xl-6 col-lg-6">
+                  <div class="tf__design_form">
+                    <h2 class="has-animation">GET TOUCH ME?</h2>
+                    <p class="">
+                      I design, code, and build complete digital solutions. Let’s connect and create something impactful together.
+                    </p>
+                    <!-- contact form unchanged -->
+                    <div class="contact-form-container"> ... </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <div class="custom-widget" data-element_type="widget" data-id="3437b03" data-widget_type="educaiton.default" id="widget-3437b03">
+        <div class="custom-widget">
+          <section class="tf__skills pt_115 xs_pt_75 pb_70 xs_pb_30" id="skills">
+               <div class="container">
+                    <div class="row">
+                         <div class="col-xl-10 col-lg-8 m-auto mb_60">
+                              <div class="mb_40">
+                                             <div class="tf__section_heading">
+               <h5 class="has-animation" style=""><div class="anim_line" style="display: block; text-align: center; position: relative;"><div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0%);" class="anim_char">E</div><div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0%);" class="anim_char">D</div><div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0%);" class="anim_char">U</div><div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0%);" class="anim_char">C</div><div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0%);" class="anim_char">A</div><div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0%);" class="anim_char">T</div><div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0%);" class="anim_char">I</div><div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0%);" class="anim_char">O</div><div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0%);" class="anim_char">N</div> <div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0%);" class="anim_char">&amp;</div> <div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0%);" class="anim_char">S</div><div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0%);" class="anim_char">K</div><div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0%);" class="anim_char">I</div><div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0%);" class="anim_char">L</div><div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0%);" class="anim_char">L</div></div></h5>
+               <h2 class="has-animation" style=""><div class="anim_line" style="display: block; text-align: center; position: relative;"><div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0%);" class="anim_char">S</div><div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0%);" class="anim_char">h</div><div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0%);" class="anim_char">o</div><div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0%);" class="anim_char">w</div><div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0%);" class="anim_char">c</div><div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0%);" class="anim_char">a</div><div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0%);" class="anim_char">s</div><div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0%);" class="anim_char">i</div><div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0%);" class="anim_char">n</div><div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0%);" class="anim_char">g</div> <div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0%);" class="anim_char">y</div><div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0%);" class="anim_char">o</div><div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0%);" class="anim_char">u</div><div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0%);" class="anim_char">r</div> <div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0%);" class="anim_char">t</div><div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0%);" class="anim_char">a</div><div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0%);" class="anim_char">l</div><div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0%);" class="anim_char">e</div><div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0%);" class="anim_char">n</div><div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0%);" class="anim_char">t</div> </div><div class="anim_line" style="display: block; text-align: center; position: relative;"><div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0%);" class="anim_char">a</div><div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0%);" class="anim_char">m</div><div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0%);" class="anim_char">p</div><div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0%);" class="anim_char">l</div><div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0%);" class="anim_char">i</div><div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0%);" class="anim_char">f</div><div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0%);" class="anim_char">y</div><div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0%);" class="anim_char">i</div><div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0%);" class="anim_char">n</div><div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0%);" class="anim_char">g</div> <div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0%);" class="anim_char">y</div><div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0%);" class="anim_char">o</div><div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0%);" class="anim_char">u</div><div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0%);" class="anim_char">r</div> <div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0%);" class="anim_char">i</div><div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0%);" class="anim_char">m</div><div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0%);" class="anim_char">p</div><div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0%);" class="anim_char">a</div><div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0%);" class="anim_char">c</div><div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0%);" class="anim_char">t</div> </div></h2>
+          </div>
+                              </div>
+                         </div>
+                    </div>
+                    <div class="row">
+                                                       <div class="col-xl-6 col-lg-6">
+                                   <div class="tf__single_skills fade_bottom" data-trigerid="skills" data-stagger=".13" style="translate: none; rotate: none; scale: none; transform: translate(0px, 0px); opacity: 1;">
+                                        <span>2009 - 2021</span>
+                                        <h3>Schooling</h3>
+                                        <p>
+Built a strong academic foundation with a focus on Computer Science and Technology during my school years.
+This early exposure to coding and problem-solving sparked my passion for pursuing a career in IT.                                      </p>
+                                   </div>
+                              </div>
+                                                       <div class="col-xl-6 col-lg-6">
+                                   <div class="tf__single_skills fade_bottom" data-trigerid="skills" data-stagger=".13" style="translate: none; rotate: none; scale: none; transform: translate(0px, 0px); opacity: 1;">
+                                        <span>2021 - 2024</span>
+                                        <h3>Diploma in Alwardas Polytechnic</h3>
+                                        <p>
+                                            Successfully completed my diploma in Computer Science Engineering, gaining a strong foundation in programming, databases, and web technologies.
+This phase enhanced my technical skills and prepared me for advanced studies in software development.                                    </p>
+                                   </div>
+                              </div>
+                                                       <div class="col-xl-6 col-lg-6">
+                                   <div class="tf__single_skills fade_bottom" data-trigerid="skills" data-stagger=".13" style="translate: none; rotate: none; scale: none; transform: translate(0px, 0px); opacity: 1;">
+                                        <span>2024 - 2027</span>
+                                        <h3>B.TECH in Vignan Institute Of Engineering For Women's</h3>
+                                        <p>
+                                           Pursuing B.Tech in Computer Science Engineering.Focused on advancing my expertise in software development, full-stack web technologies, and emerging fields in computer science.                                     </p>
+                                   </div>
+                              </div>
+                                                       <!-- <div class="col-xl-6 col-lg-6">
+                                   <div class="tf__single_skills fade_bottom" data-trigerid="skills" data-stagger=".13" style="translate: none; rotate: none; scale: none; transform: translate(0px, 0px); opacity: 1;">
+                                        <span>2009 - 2012</span>
+                                        <h3>User Experience Design</h3>
+                                        <p>
+                                             Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit sed thisnquia consequuntur magni dolores eos qui ratione voluptatem                                        </p>
+                                   </div>
+                              </div> -->
+                                             </div>
+                    <div class="row">
+                                                       <div class="col-xl-6 col-lg-6">
+                                   <div class="tf__team_skills_bar_single fade_bottom" data-trigerid="skills" data-stagger=".25" style="translate: none; rotate: none; scale: none; transform: translate(0px, 0px); opacity: 1;">
+                                        <p>HTML</p>
+                                        <div id="bar1" class="barfiller" style="width: 76%;">
+                                             <div class="tipWrap">
+                                                  <span class="tip"></span>
+                                             </div>
+                                             <span class="fill"></span>
+                                        </div>
+                                   </div>
+                              </div>
+                                                       <div class="col-xl-6 col-lg-6">
+                                   <div class="tf__team_skills_bar_single fade_bottom" data-trigerid="skills" data-stagger=".25" style="translate: none; rotate: none; scale: none; transform: translate(0px, 0px); opacity: 1;">
+                                        <p>JAVA</p>
+                                        <div id="bar1" class="barfiller" style="width: 84%;">
+                                             <div class="tipWrap">
+                                                  <span class="tip"></span>
+                                             </div>
+                                             <span class="fill"></span>
+                                        </div>
+                                   </div>
+                              </div>
+                                                       <div class="col-xl-6 col-lg-6">
+                                   <div class="tf__team_skills_bar_single fade_bottom" data-trigerid="skills" data-stagger=".25" style="translate: none; rotate: none; scale: none; transform: translate(0px, 0px); opacity: 1;">
+                                        <p>CSS</p>
+                                        <div id="bar1" class="barfiller" style="width: 59%;">
+                                             <div class="tipWrap">
+                                                  <span class="tip"></span>
+                                             </div>
+                                             <span class="fill"></span>
+                                        </div>
+                                   </div>
+                              </div>
+                                                       <div class="col-xl-6 col-lg-6">
+                                   <div class="tf__team_skills_bar_single fade_bottom" data-trigerid="skills" data-stagger=".25" style="translate: none; rotate: none; scale: none; transform: translate(0px, 0px); opacity: 1;">
+                                        <p>PHP</p>
+                                        <div id="bar1" class="barfiller" style="width: 100%;">
+                                             <div class="tipWrap">
+                                                  <span class="tip"></span>
+                                             </div>
+                                             <span class="fill"></span>
+                                        </div>
+                                   </div>
+                              </div>
+                                                       <div class="col-xl-6 col-lg-6">
+                                   <div class="tf__team_skills_bar_single fade_bottom" data-trigerid="skills" data-stagger=".25" style="translate: none; rotate: none; scale: none; transform: translate(0px, 0px); opacity: 1;">
+                                        <p>JAVA SCRIPT , JQUERY</p>
+                                        <div id="bar1" class="barfiller" style="width: 90%;">
+                                             <div class="tipWrap">
+                                                  <span class="tip"></span>
+                                             </div>
+                                             <span class="fill"></span>
+                                        </div>
+                                   </div>
+                              </div>
+                                                       <div class="col-xl-6 col-lg-6">
+                                   <div class="tf__team_skills_bar_single fade_bottom" data-trigerid="skills" data-stagger=".25" style="translate: none; rotate: none; scale: none; transform: translate(0px, 0px); opacity: 1;">
+                                        <p>C , C++ , PYTHON</p>
+                                        <div id="bar1" class="barfiller" style="width: 84%;">
+                                             <div class="tipWrap">
+                                                  <span class="tip"></span>
+                                             </div>
+                                             <span class="fill"></span>
+                                        </div>
+                                   </div>
+                              </div>
+                                             </div>
+               </div>
+          </section>
+        </div>
+      </div>
+
+      <div class="custom-widget" data-element_type="widget" data-id="bc0687c" data-widget_type="portfolio_section.default" id="widget-bc0687c">
+        <div class="custom-widget">
+          <section class="tf__portfolio mt_120 xs_mt_80" id="projects">
+            <div class="container">
+              <div class="row">
+                <div class="col-xl-10 col-lg-9 mb_30">
+                  <div class="tf__section_heading">
+                    <h5 class="has-animation">MY RECENT PROJECTS</h5>
+                    <h2 class="has-animation">
+                      Turning Ideas Into  <br/>Impactful Web Solutions
+                    </h2>
+                  </div>
+                </div>
+              </div>
+
+              <div class="row g-4">
+               <div class="col-xl-6 col-md-6">
+                  <a class="tf__portfolio_item play_btn d-block overflow-hidden rounded-4" data-cursor="Audio &lt;br&gt; sound" href="https://drainagesystem.free.nf/index.html" aria-label="Play portfolio audio">
+                    <img src="drainagesystem.png" width="820" height="560" class="img-fluid" alt="Sound design waveform over UI layout" loading="lazy"/>
+                    <div class="text">
+                      <h4>Drainage System Revitilization</h4>
+                      <p>“A web portal for reporting and resolving drainage issues.”</p>
+                    </div>
+                  </a>
+                </div>
+                <div class="col-xl-6 col-md-6">
+                  <a class="tf__portfolio_item play_btn d-block overflow-hidden rounded-4" data-cursor="Audio &lt;br&gt; sound" href="https://codeplay.free.nf/?i=1" aria-label="Play portfolio audio">
+                    <img src="codeplay.png" width="820" height="560" class="img-fluid" alt="Sound design waveform over UI layout" loading="lazy"/>
+                    <div class="text">
+                      <h4>Code Play</h4>
+                      <p>“A multiplayer quiz game for learning programming.”</p>
+                    </div>
+                  </a>
+                </div>
+                <!-- <div class="col-xl-6 col-md-6">
+                  <a class="tf__portfolio_item play_btn d-block overflow-hidden rounded-4" data-cursor="Audio &lt;br&gt; sound" href="https://w.soundcloud.com/player/?visual=true&amp;url=http%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F159967086&amp;show_artwork=true&amp;maxwidth=1020&amp;maxheight=1000&amp;auto_play=1" aria-label="Play portfolio audio">
+                    <img src="https://picsum.photos/seed/portfolio-3/820/560" width="820" height="560" class="img-fluid" alt="Sound design waveform over UI layout" loading="lazy"/>
+                    <div class="text">
+                      <h4>sheet metal bending</h4>
+                      <p>soundcloud</p>
+                    </div>
+                  </a>
+                </div>
+                <div class="col-xl-6 col-md-6">
+                  <a class="tf__portfolio_item image_popup d-block overflow-hidden rounded-4" data-cursor="View &lt;br&gt; Image" href="https://picsum.photos/seed/portfolio-4/1400/900" aria-label="Open portfolio image">
+                    <img src="https://picsum.photos/seed/portfolio-4/820/560" width="820" height="560" class="img-fluid" alt="Dashboard UI with charts and cards" loading="lazy"/>
+                    <div class="text">
+                      <h4>sheet metal bending</h4>
+                      <p>Image</p>
+                    </div>
+                  </a>
+                </div>
+              </div> -->
+
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <div class="custom-widget" data-element_type="widget" data-id="5b1b4ac" data-widget_type="testimonial-section.default" id="widget-5b1b4ac">
+        <div class="custom-widget">
+          <section class="tf__testimonial pt_115 xs_pt_75">
+            <div class="container">
+              <div class="row">
+                <div class="col-xl-8 m-auto mb_30">
+                  <div class="tf__section_heading">
+                    <h5 class="has-animation">CLIENTS REVIEW</h5>
+                    <h2 class="has-animation">My testomonial</h2>
+                  </div>
+                </div>
+              </div>
+
+              <!-- <div class="row testi_slider">
+                <div class="col-xl-6">
+                  <div class="tf__single_testimonial">
+                    <div class="img">
+                      <img src="https://picsum.photos/seed/testi-1/120/120" width="120" height="120" class="img-fluid rounded-circle" alt="Client portrait: Alexander Walker" loading="lazy"/>
+                    </div>
+                    <p class="rating">
+                      <i class="fa-sharp fa-solid fa-star"></i><i class="fa-sharp fa-solid fa-star"></i><i class="fa-sharp fa-solid fa-star"></i><i class="fa-sharp fa-solid fa-star"></i><i class="fa-sharp fa-solid fa-star"></i>
+                    </p>
+                    <h3>Alexander Walker</h3>
+                    <h5>Graphic Designer</h5>
+                    <p class="description">Beautiful minimalist design and great, fast response with support. Highly recommend. Thanks Marketify!</p>
+                  </div>
+                </div>
+
+                <div class="col-xl-6">
+                  <div class="tf__single_testimonial">
+                    <div class="img">
+                      <img src="https://picsum.photos/seed/testi-2/120/120" width="120" height="120" class="img-fluid rounded-circle" alt="Client portrait: Armin Van Buuren" loading="lazy"/>
+                    </div>
+                    <p class="rating">
+                      <i class="fa-sharp fa-solid fa-star"></i><i class="fa-sharp fa-solid fa-star"></i><i class="fa-sharp fa-solid fa-star"></i><i class="fa-sharp fa-solid fa-star"></i><i class="fa-sharp fa-regular fa-star"></i>
+                    </p>
+                    <h3>Armin Van Buuren</h3>
+                    <h5>Content Manager</h5>
+                    <p class="description">Beautiful minimalist design and great, fast response with support. Highly recommend. Thanks Marketify!</p>
+                  </div>
+                </div>
+
+                <div class="col-xl-6">
+                  <div class="tf__single_testimonial">
+                    <div class="img">
+                      <img src="https://picsum.photos/seed/testi-3/120/120" width="120" height="120" class="img-fluid rounded-circle" alt="Client portrait: Alexander Walker" loading="lazy"/>
+                    </div>
+                    <p class="rating">
+                      <i class="fa-sharp fa-solid fa-star"></i><i class="fa-sharp fa-solid fa-star"></i><i class="fa-sharp fa-solid fa-star"></i><i class="fa-sharp fa-solid fa-star"></i><i class="fa-sharp fa-solid fa-star"></i>
+                    </p>
+                    <h3>Alexander Walker</h3>
+                    <h5>Graphic Designer</h5>
+                    <p class="description">Beautiful minimalist design and great, fast response with support. Highly recommend. Thanks Marketify!</p>
+                  </div>
+                </div>
+
+                <div class="col-xl-6">
+                  <div class="tf__single_testimonial">
+                    <div class="img">
+                      <img src="https://picsum.photos/seed/testi-4/120/120" width="120" height="120" class="img-fluid rounded-circle" alt="Client portrait: Armin Van Buuren" loading="lazy"/>
+                    </div>
+                    <p class="rating">
+                      <i class="fa-sharp fa-solid fa-star"></i><i class="fa-sharp fa-solid fa-star"></i><i class="fa-sharp fa-solid fa-star"></i><i class="fa-sharp fa-solid fa-star"></i><i class="fa-sharp fa-solid fa-star"></i>
+                    </p>
+                    <h3>Armin Van Buuren</h3>
+                    <h5>Content Manager</h5>
+                    <p class="description">Beautiful minimalist design and great, fast response with support. Highly recommend. Thanks Marketify!</p>
+                  </div>
+                </div> -->
+
+
+                <div class="col-xl-6">
+  <div class="tf__single_testimonial text-center">
+    <div class="img">
+      <!-- <img src="https://picsum.photos/seed/comingsoon/120/120" width="120" height="120" class="img-fluid rounded-circle" alt="Placeholder profile" loading="lazy"/> -->
+    </div>
+    <p class="rating">
+      <i class="fa-sharp fa-regular fa-star"></i><i class="fa-sharp fa-regular fa-star"></i><i class="fa-sharp fa-regular fa-star"></i><i class="fa-sharp fa-regular fa-star"></i><i class="fa-sharp fa-regular fa-star"></i>
+    </p>
+    <h3>Coming Soon</h3>
+    <h5>Client Testimonials</h5>
+    <p class="description">Real feedback will appear here as I grow my client base 🚀</p>
+  </div>
+</div>
+
+
+              </div>
+
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <div class="custom-widget" data-element_type="widget" data-id="aaef128" data-widget_type="marquee.default" id="widget-aaef128">
+        <div class="custom-widget">
+          <div class="tf__brand mt_120 xs_mt_80">
+            <div class="row">
+              <div class="col-12">
+                <div class="marquee_animi">
+                  <ul>
+                    <li>* PHP</li>
+                    <li>* JAVA</li>
+                    <li>* design</li>
+                    <li>* world</li>
+                    <li>* Development</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="custom-widget" data-element_type="widget" data-id="377a70f" data-widget_type="blog-section.default" id="widget-377a70f">
+        <div class="custom-widget">
+          <section class="tf__blog pt_125 xs_pt_75 pb_40 xs_pb_0" id="blog">
+            <div class="container">
+              <div class="row">
+                <div class="col-xl-8 col-lg-9 mb_30">
+                  <div class="tf__section_heading">
+                    <h5 class="has-animation">MY BLOG</h5>
+                    <h2 class="has-animation">Exploring the journey of a Full Stack Developer</h2>
+                  </div>
+                </div>
+              </div>
+
+              <!-- <div class="row g-4">
+              
+                <div class="col-xl-4 col-md-6">
+                  <div class="tf__slingle_blog fade_left" data-trigerid="blogs">
+                    <a class="tf__blog_img d-block overflow-hidden rounded-4" data-cursor="read &lt;br&gt; more" href="#">
+                      <img src="https://picsum.photos/seed/blog-2/640/420" width="640" height="420" class="img-fluid" alt="Notebook and coffee on a wooden desk" loading="lazy"/>
+                    </a>
+                    <div class="tf__blog_text">
+                      <span>October 18, 2023</span>
+                      <ul>
+                        <li><i class="fa-sharp fa-solid fa-circle-user"></i> By nandu</li>
+                        <li><i class="fa-sharp fa-solid fa-comments"></i> Comments (0)</li>
+                      </ul>
+                      <a href="#">The standard personal My portfolio</a>
+                    </div>
+                  </div>
+                </div>
+                
+                <div class="col-xl-4 col-md-6">
+                  <div class="tf__slingle_blog fade_left" data-trigerid="blogs">
+                    <a class="tf__blog_img d-block overflow-hidden rounded-4" data-cursor="read &lt;br&gt; more" href="#">
+                      <img src="https://picsum.photos/seed/blog-2/640/420" width="640" height="420" class="img-fluid" alt="Creative workspace with moodboard" loading="lazy"/>
+                    </a>
+                    <div class="tf__blog_text">
+                      <span>October 18, 2023</span>
+                      <ul>
+                        <li><i class="fa-sharp fa-solid fa-circle-user"></i> By nandu</li>
+                        <li><i class="fa-sharp fa-solid fa-comments"></i> Comments (0)</li>
+                      </ul>
+                      <a href="#">The standard personal My portfolio</a>
+                    </div>
+                  </div>
+                </div>
+                
+                <div class="col-xl-4 col-md-6">
+                  <div class="tf__slingle_blog fade_left" data-trigerid="blogs">
+                    <a class="tf__blog_img d-block overflow-hidden rounded-4" data-cursor="read &lt;br&gt; more" href="#">
+                      <img src="https://picsum.photos/seed/blog-3/640/420" width="640" height="420" class="img-fluid" alt="Laptop with UI components on screen" loading="lazy"/>
+                    </a>
+                    <div class="tf__blog_text">
+                      <span>October 18, 2023</span>
+                      <ul>
+                        <li><i class="fa-sharp fa-solid fa-circle-user"></i> By nandu</li>
+                        <li><i class="fa-sharp fa-solid fa-comments"></i> Comments (0)</li>
+                      </ul>
+                      <a href="#">Empowering your business with innovative solutions</a>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-12">
+                  <a class="common_btn" href="#">
+                    More Blog <i aria-hidden="true" class="fal fa-plus"></i>
+                  </a>
+                </div>
+              </div> -->
+
+
+              <div class="row g-4">
+  <!-- Coming Soon Blog Placeholder -->
+  <div class="col-xl-12 col-md-12">
+    <div class="tf__slingle_blog fade_left text-center" data-trigerid="blogs">
+      <a class="tf__blog_img d-block overflow-hidden rounded-4" href="#">
+        <img src="https://picsum.photos/seed/comingsoon/800/400" 
+             width="800" height="400" 
+             class="img-fluid" 
+             alt="Coming soon placeholder" 
+             loading="lazy"/>
+      </a>
+      <div class="tf__blog_text">
+        <span>Stay Tuned</span>
+        <ul>
+          <li><i class="fa-sharp fa-solid fa-circle-user"></i> By Nandu</li>
+          <li><i class="fa-sharp fa-solid fa-comments"></i> 0 Comments</li>
+        </ul>
+        <a href="#">✨ Blogs Coming Soon as I share my journey & updates ✨</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+            </div>
+          </section>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div id="magic-cursor"><div id="ball"></div></div>
+
+  <!-- SCROLL BUTTON START -->
+  <div class="progress active">
+    <svg class="progress-svg" height="100%" viewBox="-1 -1 102 102" width="100%">
+      <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98"></path>
+    </svg>
+  </div>
+  <!-- SCROLL BUTTON END -->
+
+  <footer class="footer" id="footer">
+    <div class="footer-container">
+      <div class="pt_120 xs_pt_80 sm_pt_80">
+        <div class="container">
+          <div class="row">
+            <div class="col-lg-4">
+              <div class="tf__footer_content fade_right" data-stagger=".25" data-trigerid="footer">
+                <div class="icon">
+                  <div class="icon-contianer"></div>
+                </div>
+                <div class="text">
+                  <h3>Address</h3>
+                  Visakhapatnam
+                </div>
+              </div>
+            </div>
+            <!-- <div class="col-lg-4">
+              <div class="tf__footer_content fade_right" data-stagger=".25" data-trigerid="footer">
+                <div class="icon"><div class="icon-contianer"></div></div>
+                <div class="text">
+                  <h3>Lets talk us</h3>
+                  <a href="tel:6035550123"></a>
+                  <a href="tel:6035550123">(603) 555-0123</a>
+                </div>
+              </div>
+            </div> -->
+            <div class="col-lg-4">
+              <div class="tf__footer_content fade_right" data-stagger=".25" data-trigerid="footer">
+                <div class="icon"><div class="icon-contianer"></div></div>
+                <div class="text">
+                  <h3>Send us email</h3>
+                  <a href="mailto:ananditha2311@gmail.com">ananditha2311@gmail.com</a>
+                  <!-- <a href="mailto:curtis@example.com">curtis@example.com</a> -->
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="row mt-4">
+            <div class="col-12">
+              <div class="tf__footer_copyright">
+                <p>© nandu's portfolio 2025 | All Rights Reserved</p>
+                <!-- <ul>
+                  <li><a class="text_hover_animaiton" href="#">Trams &amp; Condition</a></li>
+                  <li><a class="text_hover_animaiton" href="#">Privacy Policy</a></li>
+                  <li><a class="text_hover_animaiton" href="#">Sitemap</a></li>
+                </ul> -->
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<script id="plugin-js" src="plugin.js" type="text/javascript"></script>
+<script id="scroll_button-js" src="scroll_button.js" type="text/javascript"></script>
+<script id="sticky_sidebar-js" src="sticky_sidebar.js" type="text/javascript"></script>
+<script id="animation-js" src="animation.js" type="text/javascript"></script>
+<script id="nandu-init-js" src="main.js" type="text/javascript"></script>
+</body>
+</html>
